@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<!-- Autora: Diovanna Oliveira Betta Costa -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelDesk | Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="text/javascript" src="js/js-av2.js"></script>
+</head>
+
+<body>
+    <main class="pagina-acesso">
+        <section class="painel-marca">
+            <img class="logo" src="img/TravelDesk-logo.png" alt="TravelDesk">
+            <div class="texto-marca">
+                <h1>Sua operação.<br>Novos destinos.</h1>
+                <p>Controle a disponibilidade dos seus pacotes de viagem em um só lugar.</p>
+            </div>
+            <p class="rodape-marca">Gestão de disponibilidade turística - Desenvolvido por Diovanna Oliveira Betta Costa</p>
+        </section>
+
+        <!-- PAINEL DE LOGIN -->
+        <section class="painel-acesso">
+            <div class="cartao-acesso">
+                <h2>Acesse sua conta</h2>
+                <p class="subtitulo">Informe suas credenciais para continuar.</p>
+                <form id="frmLogin">
+                    <div class="campo">
+                        <label for="txtEmail">E-mail</label>
+                        <input type="email"
+                               id="txtEmail"
+                               placeholder="Digite seu e-mail"
+                               autofocus>
+                    </div>
+
+                    <div class="campo">
+                        <label for="txtSenha">Senha</label>
+                        <input type="password"
+                               id="txtSenha"
+                               placeholder="Digite sua senha">
+                    </div>
+
+                    <!-- Mensagem de erro -->
+                    <p id="txtMensagem" class="mensagem erro"></p>
+
+                    <button type="button"
+                            id="btnEntrar"
+                            class="botao-primario botao-largo"
+                            onclick="entrarSistema()"> <!-- Botão entrar no sistema -->
+                        Entrar no sistema
+                    </button>
+                </form>
+
+                <p class="link-cadastro">
+                    Não possui cadastro?
+                    <a href="cadastrar-usuario.html">
+                        Cadastre-se
+                    </a>
+                </p>
+
+                <button type="button"
+                        id="btnEncerrar"
+                        class="botao-perigo botao-largo"
+                        onclick="encerrarSistema()"> <!-- Botão encerrar o sistema -->
+                    Encerrar sistema
+                </button>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

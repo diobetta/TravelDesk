@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelDesk | Menu principal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="text/javascript" src="js/js-av2.js"></script>
+</head>
+
+<body onload="verificarSessao()"> <!-- Verificação da sessão -->
+
+    <div class="pagina-interna">
+        <!-- MENU LATERAL -->
+        <aside class="menu-lateral">
+            <img class="logo" src="img/TravelDesk-logo.png" alt="TravelDesk">
+            <p class="titulo-menu">Operações</p>
+            <nav class="navegacao">
+                <a href="menu.html" class="ativo">
+                    Menu principal
+                </a>
+                <a href="registrar-pacote.html">
+                    Registrar pacote
+                </a>
+                <a href="liberar-vagas.html">
+                    Liberar disponibilidade
+                </a>
+                <a href="reservar-vagas.html">
+                    Efetuar reserva
+                </a>
+                <a href="consultar-pacote.html">
+                    Consultar pacote
+                </a>
+            </nav>
+
+            <div class="rodape-menu">
+                <button type="button"
+                        class="botao-sair"
+                        onclick="voltarLogin()">
+                    Sair da operação
+                </button>
+            </div>
+        </aside>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+
+        <div class="conteudo-principal">
+            <!-- CABEÇALHO -->
+            <header class="cabecalho">
+                <p class="identificacao-ambiente">
+                    Ambiente operacional
+                </p>
+                <p id="txtUsuario" class="usuario-logado"></p>
+            </header>
+
+            <!-- ÁREA DE TRABALHO -->
+
+            <main class="area-trabalho">
+                <div class="titulo-pagina">
+                    <h1>Menu principal</h1>
+                    <p class="subtitulo">
+                        Selecione a operação que deseja realizar.
+                    </p>
+                </div>
+
+                <!-- OPERAÇÕES -->
+
+                <div class="grade-operacoes">
+                    <a href="registrar-pacote.html" class="cartao-operacao">
+                        <span class="icone-operacao">&#9998;</span>
+                        <h3>Registrar pacote</h3>
+                        <p>Cadastrar as informações do pacote de viagem.</p>
+                    </a>
+
+                    <a href="liberar-vagas.html" class="cartao-operacao">
+                        <span class="icone-operacao">+</span>
+                        <h3>Liberar disponibilidade</h3>
+                        <p>Adicionar novas vagas para comercialização.</p>
+                    </a>
+
+                    <a href="reservar-vagas.html" class="cartao-operacao">
+                        <span class="icone-operacao">&minus;</span>
+                        <h3>Efetuar reserva</h3>
+                        <p>Deduzir vagas da disponibilidade atual.</p>
+                    </a>
+
+                    <a href="consultar-pacote.html" class="cartao-operacao">
+                        <span class="icone-operacao">&#9776;</span>
+                        <h3>Consultar pacote</h3>
+                        <p>Visualizar as informações e a disponibilidade do pacote.</p>
+                    </a>
+                </div>
+            </main>
+
+            <!-- RODAPÉ -->
+
+            <footer class="rodape-interno">
+                TravelDesk | Desenvolvido por Diovanna Oliveira Betta Costa
+            </footer>
+        </div>
+    </div>
+
+</body>
+
+</html>

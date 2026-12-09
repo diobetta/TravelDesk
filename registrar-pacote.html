@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelDesk | Registrar pacote</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="text/javascript" src="js/js-av2.js"></script>
+</head>
+
+<body onload="verificarSessao()"> <!-- Verificação da sessão -->
+    <div class="pagina-interna">
+
+        <!-- MENU LATERAL -->
+
+        <aside class="menu-lateral">
+            <img class="logo" src="img/TravelDesk-logo.png" alt="TravelDesk">
+            <p class="titulo-menu">Operações</p>
+            <nav class="navegacao">
+                <a href="menu.html">Menu principal</a>
+                <a href="registrar-pacote.html" class="ativo">
+                    Registrar pacote
+                </a>
+                <a href="liberar-vagas.html">
+                    Liberar disponibilidade
+                </a>
+                <a href="reservar-vagas.html">
+                    Efetuar reserva
+                </a>
+                <a href="consultar-pacote.html">
+                    Consultar pacote
+                </a>
+            </nav>
+
+            <div class="rodape-menu">
+                <button type="button"
+                        class="botao-sair"
+                        onclick="voltarLogin()">
+                    Sair da operação
+                </button>
+            </div>
+        </aside>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+
+        <div class="conteudo-principal">
+            <header class="cabecalho">
+                <p class="identificacao-ambiente">
+                    Ambiente operacional
+                </p>
+                <p id="txtUsuario" class="usuario-logado"></p>
+            </header>
+
+            <!-- FORMULÁRIO DE CADASTRO -->
+
+            <main class="area-trabalho">
+                <div class="titulo-pagina">
+                    <h1>Registrar pacote</h1>
+                    <p class="subtitulo">
+                        Informe os dados do pacote de viagem.
+                    </p>
+                </div>
+
+                <div class="cartao-formulario">
+                    <h3>Informações do pacote</h3>
+                    <form id="frmPacote">
+                        <div class="grade-campos">
+                            <div class="campo campo-completo">
+                                <label for="txtNomePacote">
+                                    Nome do pacote <span class="obrigatorio">*</span>
+                                </label>
+                                <input type="text"
+                                       id="txtNomePacote"
+                                       placeholder="Digite o nome do pacote"
+                                       autofocus>
+                            </div>
+
+                            <div class="campo">
+                                <label for="txtCidadeSaida">
+                                    Cidade de saída <span class="obrigatorio">*</span>
+                                </label>
+                                <input type="text"
+                                       id="txtCidadeSaida"
+                                       placeholder="Informe a cidade de saída">
+                            </div>
+
+                            <div class="campo">
+                                <label for="txtDestino">
+                                    Destino <span class="obrigatorio">*</span>
+                                </label>
+                                <input type="text"
+                                       id="txtDestino"
+                                       placeholder="Informe o destino">
+                            </div>
+
+                            <div class="campo">
+                                <label for="txtQuantidadeDiarias">
+                                    Quantidade de diárias <span class="obrigatorio">*</span>
+                                </label>
+                                <input type="number"
+                                       id="txtQuantidadeDiarias"
+                                       min="1"
+                                       placeholder="Informe a quantidade">
+                            </div>
+
+                            <div class="campo">
+                                <label for="txtVagasDisponiveis">
+                                    Vagas disponíveis <span class="obrigatorio">*</span>
+                                </label>
+                                <input type="number"
+                                       id="txtVagasDisponiveis"
+                                       min="0"
+                                       placeholder="Informe a quantidade">
+                            </div>
+                        </div>
+
+                        <p id="txtMensagem" class="mensagem"></p>
+
+                        <div class="acoes">
+                            <button type="button"
+                                    class="botao-secundario"
+                                    onclick="location.replace('menu.html')">
+                                Voltar ao menu
+                            </button>
+
+                            <button type="button"
+                                    class="botao-primario"
+                                    onclick="registrarPacote()">
+                                Registrar pacote
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </main>
+
+            <!-- RODAPÉ -->
+
+            <footer class="rodape-interno">
+                TravelDesk | Desenvolvido por Diovanna Oliveira Betta Costa
+            </footer>
+        </div>
+    </div>
+
+</body>
+
+</html>

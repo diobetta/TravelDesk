@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelDesk | Cadastro de usuário</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="text/javascript" src="js/js-av2.js"></script>
+</head>
+
+<body>
+    <main class="pagina-acesso">
+        <section class="painel-marca">
+            <img class="logo" src="img/TravelDesk-logo.png" alt="TravelDesk">
+            <div class="texto-marca">
+                <h1>Sua operação.<br>Novos destinos.</h1>
+                <p>Controle a disponibilidade dos seus pacotes de viagem em um só lugar.</p>
+            </div>
+            <p class="rodape-marca">Gestão de disponibilidade turística | Desenvolvido por Diovanna Oliveira Betta Costa</p>
+        </section>
+
+        <!-- PAINEL DE CADASTRO -->
+        <section class="painel-acesso">
+            <div class="cartao-acesso">
+                <h2>Cadastro de usuário</h2>
+                <p class="subtitulo">Crie suas credenciais de acesso.</p>
+                <form id="frmCadastroUsuario">
+                    <div class="campo">
+                        <label for="txtEmail">E-mail</label>
+                        <input type="email"
+                               id="txtEmail"
+                               placeholder="Digite seu e-mail"
+                               autofocus>
+                    </div>
+
+                    <div class="campo">
+                        <label for="txtSenha">Senha</label>
+                        <input type="password"
+                               id="txtSenha"
+                               placeholder="Crie sua senha">
+                    </div>
+
+                    <p id="txtMensagem" class="mensagem"></p>
+
+                    <button type="button"
+                            id="btnCadastrar"
+                            class="botao-primario botao-largo"
+                            onclick="cadastrarUsuario()"> <!-- Botão de cadastro -->
+                        Cadastrar usuário
+                    </button>
+                </form>
+
+                <p class="link-cadastro">
+                    Já possui cadastro?
+                    <a href="index.html">Acesse sua conta</a>
+                </p>
+
+                <button type="button"
+                        class="botao-secundario botao-largo"
+                        onclick="location.replace('index.html')">
+                    Voltar ao login
+                </button>
+            </div>
+        </section>
+
+    </main>
+</body>
+
+</html>
